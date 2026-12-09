@@ -20,9 +20,16 @@ updates:
       default-days: 7
       exclude:
         # Our own releases should be picked up immediately.
-        # Dependabot shows normalized names (zope-browser), so list both.
+        # Dependabot may match normalized names (zope-browser, btrees),
+        # so list both spellings.
         - "zope.*"
         - "zope-*"
+        - "BTrees"
+        - "btrees"
+        - "persistent"
+        - "transaction"
+        - "ZODB"
+        - "zodb"
     pull-request-branch-name:
       separator: "-"
     labels:
